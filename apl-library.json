@@ -3,7 +3,7 @@
  "package": "isnady",
  "version": "1.0.0",
  "title": "مكتبة isnady للغة APL",
- "description": "مكتبة isnady للغة APL. كلمات عربية للغة APL تلف حزمة isnady.",
+ "description": "البحث في الأحاديث وأسانيدها بأسماء عربية: الرواة وأحكام الجرح والتعديل وحالة الإعداد.",
  "entry": "isnady_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
